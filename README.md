@@ -114,4 +114,4 @@ python scripts/conferir_numeros.py
 
 ## Autor
 
-Vitor Argolo, em transição da área administrativa para análise de dados. [GitHub](https://github.com/VitorArgolo-BI)
+Vitor Argolo, em transição da área administrativa para análise de dados. [GitHub](https://github.com/vitorgargolo)
